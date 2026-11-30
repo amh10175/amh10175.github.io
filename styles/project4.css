@@ -1,0 +1,59 @@
+header {
+    width: 100%;
+    font-family: Arial, sans-serif;
+}
+.top-header {
+    display: grid;
+    grid-template-columns: 28% 1fr 180px;
+    align-items: center;
+    height: 75px;
+    background-color: #F4EAEC;
+}
+.logo {
+    padding-left: 40px;
+}
+.logo img {
+    width: 180px;
+    height: auto;
+}
+.hours {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex: 1;
+    font-family: "OleoScript-Regular.ttf";
+    font-weight: bold;
+    font-style: italic;
+    color: #252D4A;
+}
+.tickets {
+    width: 180px;
+    height: 100%;
+    border: 0;
+    border-radius: 0;
+    background-color: #783B50;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 24px;
+    font-weight: bold;
+    font-family: Arial, sans-serif;
+    cursor: pointer;
+}
+.tickets:hover {
+    background-color: #5F2E3E;
+}
+.nav-bar {
+    height: 75px;
+    background-color: #252D4A;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 45px;
+}
+.nav-bar a{
+    font-size: 16px;
+    text-decoration: none;
+    color: white;
+}
