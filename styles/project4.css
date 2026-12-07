@@ -1,22 +1,24 @@
 body {
     font-family: Arial, sans-serif;
+    margin: 0;
+    color: #252D4A;
 }
 header {
     width: 100%;
 }
 .top-header {
-    display: grid;
-    grid-template-columns: 180px 1fr 180px;
+    display: flex;
+    flex-direction: row;
     align-items: center;
     height: 75px;
     background-color: #F4EAEC;
+    justify-content: space-between;
 }
 .logo {
     padding-left: 40px;
 }
 .logo img {
     width: 180px;
-    height: auto;
 }
 .hours {
     display: flex;
@@ -26,23 +28,28 @@ header {
     font-family: "OleoScript-Regular.ttf";
     font-weight: bold;
     font-style: italic;
-    color: #252D4A;
+    font-size: 20px;
 }
+button {
+    background-color: #783B50;
+    color: white;
+    border: 0;
+    border-radius: 0;
+    padding: 9px 12px;
+    font-size: 12px;
+    font-weight: bold;
+}
+button:hover {
+    background-color: #B77D83;
+}
+
 .tickets {
     width: 180px;
     height: 75px;
-    border: 0;
-    border-radius: 0;
-    background-color: #783B50;
-    color: white;
     display: flex;
     justify-content: center;
     align-items: center;
     font-size: 24px;
-    font-weight: bold;
-}
-.tickets:hover {
-    background-color: #5F2E3E;
 }
 .nav-bar {
     height: 75px;
@@ -57,6 +64,273 @@ header {
     text-decoration: none;
     color: white;
 }
+.nav-bar a[aria-current="page"] {
+    color: #783B50;
+}
+.hero {
+    display: flex;
+    gap: 20px;
+    padding: 20px 20px 10px;
+}
+
+.hero-image {
+    width: 50%;
+    max-width: 660px;
+}
+
+.hero-image img {
+    width: 100%;
+}
+
+.hero-text {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+h1 {
+    font-family: "Kalnia-VariableFont_wdth,wght.ttf";
+    font-size: 26px;
+    margin: 2px 0 15px;
+}
+
+h2 {
+    font-family: "OleoScript-Regular.ttf";
+    font-style: italic;
+    font-size: 19px;
+    margin: 0 0 8px;
+}
+b {
+    font-size: 12px;
+}
+p {
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+.button {
+    background-color: #803D56;
+    color: white;
+    padding: 9px 12px;
+    font-size: 12px;
+    font-weight: bold;
+    display: inline-block;
+    margin-top: auto;
+}
+a {
+    text-decoration: none;
+
+}
+.current-show {
+    display: flex;
+    gap: 20px;
+    padding: 20px 20px 10px;
+}
+
+.show-image {
+    width: 50%;
+    max-width: 660px;
+}
+
+.show-image img {
+    width: 100%;
+}
+
+.show-text {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.featured {
+    background-color: #F3E9EB;
+    padding: 20px 20px 20px;
+}
+
+.events {
+    padding: 20px;
+}
+
+.events-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px 20px;
+}
+
+.event {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+}
+
+.event img {
+    width: 300px;
+    height: 200px;
+    object-fit: cover;
+}
+
+.membership {
+    background-color: #F3E9EB;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+}
+
+.membership b {
+    font-size: 12px;
+} 
+
+.membership ul {
+    padding-left: 18px;
+    margin-top: 5px;
+    font-size: 12px;
+}
+
+.membership .button {
+    margin-bottom: 5px;
+}
+
+.visit-page {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+    color: #252E4E;
+}
+
+.visit-info {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.visit-image {
+    width: 50%;
+}
+
+.visit-image img {
+    width: 100%;
+    max-width: 660px;
+    object-fit: cover;
+}
+
+.amenities {
+    font-size: 12px;
+    margin-top: 16px;
+}
+
+.amenities ul {
+    margin-top: 2px;
+    padding-left: 19px;
+    line-height: 1.25;
+}
+
+.exhibitions-heading {
+    padding: 20px;
+}
+
+.current-exhibitions {
+    background-color: #F3E9EB;
+    padding: 12px 20px 10px;
+}
+
+.current-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.current-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.current-card img {
+    width: 100%;
+    max-width: 660px;
+    height: 440px;
+    object-fit: cover;
+    margin-bottom: 14px;
+}
+
+.current-card b {
+    margin-bottom: 10px;
+}
+
+.upcoming-exhibitions,
+.past-exhibitions {
+    padding: 10px 20px 10px;
+}
+
+.exhibition-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px 20px;
+}
+
+.exhibition-item {
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+}
+
+.exhibition-item img {
+    width: 300px;
+    height: 200px;
+    object-fit: cover;
+}
+
+.exhibition-description {
+    font-size: 12px;
+    line-height: 1.25;
+}
+
+.exhibition-description b {
+    font-size: 12px;
+}
+
+.exhibition-description p {
+    margin: 2px 0;
+}
+
+.exhibition-description .date {
+    margin-top: 28px;
+}
+
+.past-exhibitions {
+    padding-top: 10px;
+    padding-bottom: 15px;
+}
+
+.past-exhibitions .date {
+    margin-top: 35px;
+}
+
+.artists-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    column-gap: 35px;
+    row-gap: 14px;
+    padding: 20px 20px;
+}
+
+.artist-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.artist-card img {
+    width: 380px;
+    height: 570px;
+    object-fit: cover;
+}
 
 footer {
     width: 100%;
@@ -68,6 +342,7 @@ footer {
     background-color: #252D4A;
     color: white;
     padding: 20px 40px;
+    font-size: 12px;
 }
 
 footer > div {

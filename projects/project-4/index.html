@@ -3,26 +3,29 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Aurora Art Home</title>
+    <title>Aurora Art Museum</title>
     <link rel="stylesheet" href="../../styles/project4.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+<script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
 </head>
 <body>
     <header>
     <div class="top-header">
         <div class="logo">
-            <img src="../../images/p4img/logo.svg" alt="Aurora Art Museum">
+            <img src="../../images/p4img/logo.svg" alt="Aurora Art Museum" width="660px">
         </div>
 
         <div class="hours">
             <div>Tuesday-Friday: 10am-6pm Saturday: 10am-8pm Sunday: 12pm-5pm</div>
         </div>
 
-        <button type="button" class="tickets">TICKETS</button>
+        <a class="button" href="visit.html">TICKETS</a>
 
     </div>
 
     <div class="nav-bar">
 
+        <a href="index.html" aria-current="page"><div>Home</div></a>
         <a href="visit.html"><div>Visit</div></a>
         <a href="exhibitions.html"><div>Exhibitions</div></a>
         <a href="artists.html"><div>Artists</div></a>
@@ -33,20 +36,121 @@
         <a href="about.html"><div>About</div></a>
 
     </div>
-
 </header>
-<div class="home">
-    <div>
+
+<div class="hero">
+    <div class="hero-image">
         <img src="../../images/p4img/Musuem Entrance.svg" alt="Aurora Art Museum">
     </div>
-    <div>
+    <div class="hero-text">
         <h1>A Place to Explore Art, Ideas, and Community</h1>
         <p>A contemporary cultural hub dedicated to celebrating
 creativity, fostering dialogue, and connecting communities through the power of art.</p>
     
-        <button type="button" class="visit">Plan Your Visit</button>
+        <a class="button" href="visit.html">Plan Your Visit</a>
     </div>
+</div>
+
+<div class="current-show">
+    <div class="show-text">
+        <h2>Current Show</h2>
+        <b>Light & Shadow: New Dimensions in Contemporary Art</b>
+        <p>A collection of immersive installations exploring perception, contrast, and form.</p>
+        <a class="button" href="light-shadow.html">View Exhibition</a>
     </div>
+    <div class="show-image">
+        <img src="../../images/p4img/Light & Shadow.svg" alt="Aurora Art Museum">
+    </div>
+</div>
+
+<div class="featured">
+    <h2>Featured Artwork</h2>
+    <div id="carouselMultiple" class="carousel slide" data-bs-ends="stop" style="--bs-carousel-items: 3; --bs-carousel-items-gap: 1rem;">
+  <div class="d-flex justify-content-between align-items-center">
+    <div>
+      <button class="btn-icon btn-sm" type="button" data-bs-target="#carouselMultiple" data-bs-slide="prev" style="--bs-carousel-control-icon-width: 1rem;">
+        <span class="carousel-icon-prev" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button class="btn-icon btn-sm" type="button" data-bs-target="#carouselMultiple" data-bs-slide="next" style="--bs-carousel-control-icon-width: 1rem;">
+        <span class="carousel-icon-next" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+  </div>
+  <div class="carousel-inner">
+    <div class="carousel-item active"><img src="../../images/p4img/Midnight River.svg" class="d-block w-400 h-200" alt="..."></div>
+    <div class="carousel-item"><img src="../../images/p4img/Ceremonial Vase.svg" class="d-block w-400 h-200" alt="..."></div>
+    <div class="carousel-item"><img src="../../images/p4img/Cityscape.svg" class="d-block w-400 h-200" alt="..."></div>
+    <div class="carousel-item"><img src="../../images/p4img/Auruora Rising.svg" class="d-block w-400 h-200" alt="..."></div>
+    <div class="carousel-item"><img src="../../images/p4img/Threads.svg" class="d-block w-400 h-200" alt="..."></div>
+    <div class="carousel-item"><img src="../../images/p4img/Self-portrait.svg" class="d-block w-400 h-200" alt="..."></div>
+    <div class="carousel-item"><img src="../../images/p4img/Landscape.svg" class="d-block w-400 h-200"  alt="..."></div>
+  </div>
+</div>
+</div>
+
+<div class="events">
+    <h2>Upcoming Events</h2>
+    <div class="events-grid">
+        <div class="event">
+            <img src="../../images/p4img/First Fridays.svg" alt="First Fridays">
+            <div>
+                <b>First Fridays</b>
+                <p>Late-night gallery hours,
+                live performances, and
+                food trucks.</p>
+            </div>
+        </div>
+
+        <div class="event">
+            <img src="../../images/p4img/Artist Talks.svg" alt="Artist Talks">
+            <div>
+                <b>Artist Talks</b>
+                <p>Meet the creators behind
+                the work, every second
+                Saturday.</p>
+            </div>
+        </div>
+
+        <div class="event">
+            <img src="../../images/p4img/Family Sunday.svg" alt="Family Sunday">
+            <div>
+                <b>Family Sunday</b>
+                <p>Interactive workshops
+                designed for children
+                and parents alike.</p>
+            </div>
+        </div>
+
+        <div class="event">
+            <img src="../../images/p4img/Film Nights.svg" alt="Film Nights">
+            <div>
+                <b>Film Nights</b>
+                <p>Screenings of art
+                documentaries and
+                experimental films.</p>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+<div class="membership">
+    <div class="membership-text">
+    <h2>Membership</h2>
+    <b>Benefits Include:</b>
+    <ul>
+        <li>Free unlimited admission</li>
+        <li>Invitations to members-only previews</li>
+        <li>Discounts at the gift shop and café</li>
+        <li>Exclusive access to travel opportunities with museum curators</li>
+    </ul>
+    </div>
+    <a class="button" href="visit.html">Become a Member</a>
+</div>
+
 <footer>
     <div class="location">
         <li>Aurora Art Museum</li>
