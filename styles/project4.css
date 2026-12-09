@@ -2,6 +2,8 @@ body {
     font-family: Arial, sans-serif;
     margin: 0;
     color: #252D4A;
+    background-color: white;
+    max-width: 1440px;
 }
 header {
     width: 100%;
@@ -30,7 +32,7 @@ header {
     font-style: italic;
     font-size: 20px;
 }
-button {
+.button {
     background-color: #783B50;
     color: white;
     border: 0;
@@ -39,7 +41,7 @@ button {
     font-size: 12px;
     font-weight: bold;
 }
-button:hover {
+.button:hover {
     background-color: #B77D83;
 }
 
@@ -101,27 +103,15 @@ h2 {
     font-size: 19px;
     margin: 0 0 8px;
 }
-b {
-    font-size: 12px;
-}
+b {font-size: 12px;}
+
 p {
     font-size: 12px;
     margin-top: 5px;
 }
 
-.button {
-    background-color: #803D56;
-    color: white;
-    padding: 9px 12px;
-    font-size: 12px;
-    font-weight: bold;
-    display: inline-block;
-    margin-top: auto;
-}
-a {
-    text-decoration: none;
+a {text-decoration: none;}
 
-}
 .current-show {
     display: flex;
     gap: 20px;
@@ -178,10 +168,6 @@ a {
     justify-content: space-between;
     align-items: flex-end;
 }
-
-.membership b {
-    font-size: 12px;
-} 
 
 .membership ul {
     padding-left: 18px;
@@ -299,7 +285,7 @@ a {
 }
 
 .exhibition-description .date {
-    margin-top: 28px;
+    margin-top: 20px;
 }
 
 .past-exhibitions {
@@ -329,7 +315,174 @@ a {
 .artist-card img {
     width: 380px;
     height: 570px;
+}
+
+.collection-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px 10px;
+}
+
+.collection-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    padding: 10px 20px;
+}
+
+.pink-row {
+    background-color: #F3E9EB;
+}
+
+.white-row {
+    background-color: white;
+}
+
+.collection-image {
+    width: 50%;
+}
+
+.collection-image img {
+    width: 660px;
+    height: 330px;
     object-fit: cover;
+    display: block;
+}
+
+.events-heading {
+    padding: 10px 20px 10px;
+}
+
+.event-row {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 10px 20px;
+    height: 215px;
+}
+
+.pink-event {
+    background-color: #F3E9EB;
+}
+.event-image {
+    width: 50%;
+    height: 100%;
+}
+
+.event-image img {
+    width: 660px;
+    height: 440px;
+    object-fit: cover;
+    display: block;
+}
+
+.event-info {
+    width: 50%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 10px 0;
+}
+
+.learn-heading {
+    padding: 10px 20px 10px;
+}
+
+.learn-row {
+    display: flex;
+    align-items: stretch;
+    gap: 20px;
+    padding: 10px 20px;
+    height: 200px;
+}
+
+.pink-learn {
+    background-color: #F3E9EB;
+}
+
+.learn-image {
+    width: 50%;
+    height: 100%;
+}
+
+.learn-image img {
+    width: 660px;
+    height: 440px;
+    object-fit: cover;
+    display: block;
+}
+
+.learn-info {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    position: relative;
+}
+
+.learn-info ul {
+    font-size: 11px;
+    line-height: 1.3;
+    padding-left: 14px;
+    margin: 0;
+}
+
+.join-heading {
+    padding: 10px 20px 15px;
+}
+
+.membership-section {
+    background-color: #F3E9EB;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    padding: 10px 20px 10px;
+    min-height: 164px;
+}
+
+.membership-levels,
+.membership-benefits {
+    width: 50%;
+}
+
+.membership-benefits ul {
+    font-size: 11px;
+    line-height: 1.25;
+    padding-left: 15px;
+    margin: 0;
+}
+
+.support-section {
+    background-color: white;
+    padding: 10px 20px 10px;
+}
+
+
+.support-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 25px;
+    row-gap: 12px;
+}
+
+.about-heading {
+    padding: 10px 20px 10px;
+}
+
+
+.about-section {
+    padding: 10px 20px;
+}
+
+.pink-about {
+    background-color: #F3E9EB;
+}
+.about-footer {
+    width: 100%;
+    text-align: center;
 }
 
 footer {
@@ -371,4 +524,152 @@ footer a:hover {
 .connect img {
     width: 50px;
     height: 50px;
+}
+
+@media (max-width: 320px) {
+    body {
+        max-width: 320px;
+    }
+
+    .top-header {
+        height: auto;
+        flex-wrap: wrap;
+        padding: 10px 0;
+    }
+
+    .logo {
+        width: 100%;
+        padding: 0;
+        text-align: center;
+    }
+
+    .logo img {
+        width: 160px;
+    }
+
+    .hours {
+        width: 100%;
+        padding: 8px 12px;
+        text-align: center;
+        font-size: 16px;
+    }
+
+    .button {
+        width: 100%;
+        box-sizing: border-box;
+        padding: 10px 12px;
+        text-align: center;
+    }
+
+    .nav-bar {
+        height: auto;
+        flex-wrap: wrap;
+        gap: 10px 16px;
+        padding: 12px;
+    }
+
+    .nav-bar a {
+        font-size: 14px;
+    }
+
+    .hero,
+    .current-show,
+    .visit-page,
+    .event,
+    .exhibition-item,
+    .collection-item,
+    .event-row,
+    .learn-row,
+    .membership {
+        flex-direction: column;
+    }
+
+    .hero,
+    .current-show,
+    .events-grid,
+    .current-grid,
+    .exhibition-grid,
+    .artists-grid,
+    .support-grid {
+        padding: 12px;
+    }
+
+    .hero-image,
+    .hero-text,
+    .show-image,
+    .show-text,
+    .visit-info,
+    .visit-image,
+    .collection-image,
+    .event-image,
+    .event-info,
+    .learn-image,
+    .learn-info,
+    .membership-levels,
+    .membership-benefits {
+        width: 100%;
+    }
+
+    .events-grid,
+    .current-grid,
+    .exhibition-grid,
+    .artists-grid,
+    .support-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .event,
+    .exhibition-item,
+    .collection-item {
+        gap: 10px;
+    }
+
+    .event img,
+    .exhibition-item img,
+    .artist-card img {
+        width: 100%;
+        height: auto;
+    }
+
+    .current-card img {
+        height: auto;
+    }
+
+    .collection-image img,
+    .event-image img,
+    .learn-image img {
+        width: 100%;
+        height: auto;
+    }
+
+    .event-row,
+    .learn-row {
+        height: auto;
+    }
+
+    .membership-section {
+        flex-direction: column;
+        min-height: auto;
+    }
+
+    footer {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        padding: 20px;
+    }
+
+    .about-heading,
+    .about-section,
+    .about-footer,
+    .exhibitions-heading,
+    .current-exhibitions,
+    .upcoming-exhibitions,
+    .past-exhibitions,
+    .events-heading,
+    .learn-heading,
+    .join-heading,
+    .support-section {
+        box-sizing: border-box;
+        width: 100%;
+    }
 }
