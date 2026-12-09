@@ -73,7 +73,7 @@ header {
     color: white;
 }
 .nav-bar a[aria-current="page"] {
-    color: #783B50;
+    color: #B77D83;
 }
 .hero {
     display: flex;
@@ -221,7 +221,10 @@ a {text-decoration: none;}
 }
 
 .exhibitions-heading {
-    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px 10px;
 }
 
 .current-exhibitions {
@@ -303,6 +306,12 @@ a {text-decoration: none;}
     margin-top: 35px;
 }
 
+.artists-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px 10px;
+}
 .artists-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -608,11 +617,6 @@ footer a:hover {
         justify-content: center;
         border-bottom: 1px solid rgba(255, 255, 255, 0.08);
         font-size: 20px;
-    }
-
-    .nav-bar a[aria-current="page"] {
-        color: white;
-        background-color: #783B50;
     }
 
     .hero,
